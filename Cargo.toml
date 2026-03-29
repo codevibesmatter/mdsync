@@ -1,0 +1,30 @@
+[workspace]
+resolver = "2"
+members = ["mdsync-core", "mdsync-cli"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+repository = "https://github.com/baseplane-ai/mdsync"
+description = "Cross-platform bidirectional markdown sync with GitHub"
+
+[workspace.dependencies]
+mdsync-core = { path = "mdsync-core" }
+git2 = "0.20"
+notify = "7"
+serde = { version = "1", features = ["derive"] }
+serde_yaml = "0.9"
+serde_json = "1"
+sha2 = "0.10"
+tokio = { version = "1", features = ["full"] }
+clap = { version = "4", features = ["derive"] }
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+notify-rust = "4"
+open = "5"
+async-trait = "0.1"
+glob = "0.3"
+thiserror = "2"
+chrono = { version = "0.4", features = ["serde"] }
+anyhow = "1"

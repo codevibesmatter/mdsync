@@ -1,0 +1,19 @@
+[package]
+name = "mdsync-cli"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "CLI for mdsync — bidirectional markdown sync with GitHub"
+
+[[bin]]
+name = "mdsync"
+path = "src/main.rs"
+
+[dependencies]
+mdsync-core = { workspace = true }
+clap = { workspace = true }
+tokio = { workspace = true }
+tracing = { workspace = true }
+tracing-subscriber = { workspace = true }
+serde_yaml = { workspace = true }
+anyhow = { workspace = true }

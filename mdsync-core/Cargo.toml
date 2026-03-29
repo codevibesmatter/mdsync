@@ -1,0 +1,23 @@
+[package]
+name = "mdsync-core"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Core sync engine for mdsync — file watching, git operations, conflict handling"
+
+[dependencies]
+git2 = { workspace = true }
+notify = { workspace = true }
+serde = { workspace = true }
+serde_yaml = { workspace = true }
+serde_json = { workspace = true }
+sha2 = { workspace = true }
+tokio = { workspace = true }
+tracing = { workspace = true }
+notify-rust = { workspace = true }
+open = { workspace = true }
+async-trait = { workspace = true }
+glob = { workspace = true }
+thiserror = { workspace = true }
+chrono = { workspace = true }
+anyhow = { workspace = true }
